@@ -1,0 +1,46 @@
+# STM32CubeIDE specific files and directories to ignore
+
+# IDE specific settings and metadata (personal to each developer)
+.metadata/
+.settings/
+*.launch
+
+# Build output directories
+Debug/
+Release/
+build/
+
+# Object files, libraries, and executables generated during build
+*.d
+*.o
+*.ko
+*.obj
+*.elf
+*.ilk
+*.map
+*.exp
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.so.*
+*.dylib
+*.exe
+*.out
+*.hex
+
+# C/C++ editor specific files
+.cproject
+.project
+*~
+
+# Optional: Linker script file (if you generate it automatically and don't customize it manually)
+# Uncomment the next line if you want to ignore it.
+# *.ld
+
+# Optional: Keep the Drivers and Middlewares folders in version control as they are part of the firmware
+# If you prefer to manage them as git submodules or download them on build, you might ignore them.
+# Drivers/
+# Middlewares/
